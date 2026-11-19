@@ -50,3 +50,5 @@ Run `python -m http.server 8765 --directory web` from this repository, then open
 Serve over HTTP(S), not file://, because WebAssembly and model loading use fetch. Three sample flags are included. Uploaded images are resized with their aspect ratio preserved. Similar flags and out-of-domain inputs remain limitations.
 
 ONNX Runtime Web 1.22.0 is distributed under its MIT license; see `web/assets/ONNX-RUNTIME-LICENSE`.
+
+The browser demo supports Uzbek, English and Korean. The language selector updates labels and country names, and remembers the selection on the device.
