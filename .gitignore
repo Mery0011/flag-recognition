@@ -1,0 +1,9 @@
+*.pth
+*.pt
+*.zip
+*.jpg
+*.png
+__pycache__/
+.ipynb_checkpoints/
+.env
+.DS_Store

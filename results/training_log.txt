@@ -1,0 +1,31 @@
+Davr 1/10: loss=1.9391, valid=95.00%
+Eng yaxshi model Drive ga saqlandi
+Davr 2/10: loss=0.4609, valid=96.98%
+Eng yaxshi model Drive ga saqlandi
+Davr 3/10: loss=0.2751, valid=98.10%
+Eng yaxshi model Drive ga saqlandi
+Davr 4/10: loss=0.6219, valid=99.64%
+Eng yaxshi model Drive ga saqlandi
+Davr 5/10: loss=0.0190, valid=99.84%
+Eng yaxshi model Drive ga saqlandi
+Davr 6/10: loss=0.0084, valid=99.96%
+Eng yaxshi model Drive ga saqlandi
+Davr 7/10: loss=0.0041, valid=99.84%
+Davr 8/10: loss=0.0026, valid=100.00%
+Eng yaxshi model Drive ga saqlandi
+Davr 9/10: loss=0.0017, valid=100.00%
+Davr 10/10: loss=0.0019, valid=100.00%
+
+Sintetik test aniqligi: 100.00%
+Eng qiyin 10 sinf:
+Andorra 100.0%
+United Arab Emirates 100.0%
+Afghanistan 100.0%
+Antigua and Barbuda 100.0%
+Anguilla 100.0%
+Albania 100.0%
+Armenia 100.0%
+Angola 100.0%
+Antarctica 100.0%
+Argentina 100.0%
+Natijalar: /content/drive/MyDrive/flag_model
