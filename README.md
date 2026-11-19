@@ -40,3 +40,13 @@ Identical drawings are grouped: FR/MF, BV/NO/SJ, and UM/US. Some labels represen
 - `results/training_log.txt`: recorded training and test output.
 
 The dataset archive and trained weights are not included in this repository. They remain in the project owner's Google Drive. Softmax prediction percentages are model scores, not calibrated guarantees.
+
+## Browser app
+
+The `web/` directory contains the actual trained model exported to ONNX and a browser-only UI. User images stay on the device.
+
+Run `python -m http.server 8765 --directory web` from this repository, then open http://localhost:8765.
+
+Serve over HTTP(S), not file://, because WebAssembly and model loading use fetch. Three sample flags are included. Uploaded images are resized with their aspect ratio preserved. Similar flags and out-of-domain inputs remain limitations.
+
+ONNX Runtime Web 1.22.0 is distributed under its MIT license; see `web/assets/ONNX-RUNTIME-LICENSE`.
