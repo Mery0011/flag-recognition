@@ -2,7 +2,11 @@
 
 Static browser application using the trained MobileNetV2 checkpoint exported to ONNX. All inference runs locally with ONNX Runtime Web 1.22.0 (MIT).
 
-Serve dist/ over HTTP: python -m http.server 8765 --directory dist
+Live app: https://flags-atlas.netlify.app
+
+Languages: Uzbek, English and Korean, with the selected language saved on the device.
+
+From the repository root, serve over HTTP: `python3 -m http.server 8765 --directory web`, then open http://localhost:8765.
 
 Input: PNG/JPEG/WEBP, max 10 MB. White composite, aspect-preserving fit inside 200x200, centered 224x224 canvas; ImageNet normalization. Output: 248 logits, softmax, top 3 classes. Low scores/margins show an uncertainty message, not a validated unknown-image detector.
 
